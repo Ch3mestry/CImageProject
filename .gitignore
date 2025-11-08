@@ -1,0 +1,27 @@
+# Сборка
+build/
+*.exe
+*.o
+*.obj
+*.dll
+
+# Qt
+*.pro.user
+*.autosave
+moc_*
+qrc_*
+ui_*
+
+# IDE
+.vscode/
+.idea/
+*.sln
+*.vcxproj*
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+*.tmp
